@@ -14,6 +14,7 @@ You should also see a respective `ores` folder. This is the core folder for ever
     
     {
         //This is the name of your ore. Super ores will automatically suffix the name with "super_".
+        //Each underscore will be replaced with a space, likewise each word after an underscore will be capitalized for Lang files
         "name": "iron_ore",
         //This value is optional, set it to true if you'd like a deepslate version of your ore
         "hasDeepslate": true,
